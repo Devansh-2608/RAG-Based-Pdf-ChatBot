@@ -28,7 +28,7 @@ A full-stack application that allows users to upload PDF documents and chat with
 
 ### 1. Clone the Repository
 ```bash
-git clone https://github.com/parthpatidar03/RAG-Based-Pdf-Chatbot.git
+git clone https://github.com/Devansh-2608/RAG-Based-Pdf-Chatbot.git
 cd RAG-Based-Pdf-Chatbot
 ```
 
